@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.gif" width="100%" alt="Animated monochrome digital hands header" />
+  <img src="./assets/header.jpg" width="100%" alt="Monochrome digital hands header" />
 </p>
 
 <h1 align="center">B H A V I S H Y A</h1>
